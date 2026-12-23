@@ -64,10 +64,11 @@ Aplikasi web bagi warga untuk melaporkan kerusakan jalan secara online dan meman
 
 ## 📜 Sertifikasi
 
-- **AWS Academy Graduate: Machine Learning Foundations**, Amazon Web Services (Mei 2026)
+- **Belajar Dasar Manajemen Proyek**, Dicoding Indonesia (Des 2026)
 - **Memulai Pemrograman dengan Java**, Dicoding Indonesia (Des 2026)
 - **Memulai Pemrograman dengan C**, Dicoding Indonesia (Des 2026)
 - **Belajar Prinsip Pemrograman SOLID**, Dicoding Indonesia (Des 2026)
+- **AWS Academy Graduate: Machine Learning Foundations** (Training Badge), Amazon Web Services (Mei 2026)
 
 ## 🏆 Pencapaian
 
